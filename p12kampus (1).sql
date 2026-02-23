@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Feb 19, 2026 at 02:59 AM
+-- Generation Time: Feb 23, 2026 at 11:40 PM
 -- Server version: 8.0.30
--- PHP Version: 8.2.28
+-- PHP Version: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `db_kampus`
+-- Database: `p12kampus`
 --
 
 -- --------------------------------------------------------
@@ -38,7 +38,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `password_hash`) VALUES
-(1, 'ara', '$2b$10$63MaphvqR9xbulzbsJ4fjOPR169fUqHKjD75J8Of.9VeGDy3MjYii');
+(1, 'ara', '$2b$10$63MaphvqR9xbulzbsJ4fjOPR169fUqHKjD75J8Of.9VeGDy3MjYii'),
+(2, 'syah', '$2b$10$WNAw6ztSka/Nil4OTRilPeN6XSGZFubLWej9gmf7N3A2HrerV4BP6');
 
 --
 -- Indexes for dumped tables
@@ -59,7 +60,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
